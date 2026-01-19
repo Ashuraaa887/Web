@@ -620,37 +620,36 @@
             padding-left: 15px;
         }
 
-        /* --- NEW SHORTCUT DELIVERY & TAKE AWAY STYLES --- */
-        .delivery-shortcuts {
-            display: flex;
-            gap: 12px;
-            margin-bottom: 25px;
-            margin-top: 15px;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap; 
-        }
+        
+       .delivery-shortcuts {
+    display: flex;
+    gap: 15px; 
+    margin-bottom: 25px;
+    margin-top: 15px;
+    justify-content: center;
+    align-items: center;
+}
 
-        .delivery-option {
-            flex: 1;
-            min-width: 140px;
-            max-width: 180px;
-            background: white;
-            border-radius: 15px;
-            padding: 15px;
-            text-align: center;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            border: 2px solid #eee;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 120px;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
-        }
+.delivery-option {
+    flex: 1; 
+    min-width: 140px;
+    max-width: 200px; 
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
 
         .delivery-option.active {
             border-color: var(--primary-red);
@@ -1690,20 +1689,20 @@
                     
                     <!-- NEW DELIVERY SHORTCUTS -->
                     <div class="delivery-shortcuts">
-                        <div id="svc-dine" class="delivery-option active" onclick="setSvc('Take Away')">
-                            <div class="delivery-icon">☕</div>
-                            <div class="delivery-text">Take Away</div>
-                            <div class="delivery-subtext">Ambil Sendiri</div>
-                            <div class="active-badge"></div>
-                        </div>
-                        
-                        <div id="svc-deliv" class="delivery-option" onclick="setSvc('Delivery')">
-                            <div class="delivery-icon">🏍️</div>
-                            <div class="delivery-text">Delivery</div>
-                            <div class="delivery-subtext">Antar ke Tempat</div>
-                            <div class="active-badge" style="opacity: 0;"></div>
-                        </div>
-                    </div>
+    <div id="svc-dine" class="delivery-option active" onclick="setSvc('Take Away')">
+        <div class="delivery-icon">☕</div>
+        <div class="delivery-text">Take Away</div>
+        <div class="delivery-subtext">Ambil Sendiri</div>
+        <div class="active-badge"></div>
+    </div>
+    
+    <div id="svc-deliv" class="delivery-option" onclick="setSvc('Delivery')">
+        <div class="delivery-icon">🏍️</div>
+        <div class="delivery-text">Delivery</div>
+        <div class="delivery-subtext">Antar ke Tempat</div>
+        <div class="active-badge" style="opacity: 0;"></div>
+    </div>
+</div>
                     
                     <div id="address-box" class="address-input-container hidden">
                         <input type="text" id="user-address" class="address-input" placeholder="Masukkan Alamat Lengkap Pengiriman..." value="">
